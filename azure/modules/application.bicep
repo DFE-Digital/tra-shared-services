@@ -1,3 +1,5 @@
+targetScope = 'tenant'
+
 extension microsoftGraphV1
 
 import { ApplicationConfig } from '../types.bicep'

@@ -1,3 +1,5 @@
+targetScope = 'tenant'
+
 import { ApplicationConfig } from './types.bicep'
 
 @description('Applications to create or update.')
